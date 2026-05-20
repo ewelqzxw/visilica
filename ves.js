@@ -1,4 +1,4 @@
-const wordList = ['яблоко', "картина"];
+const wordList = ['яблоко', "картина", "мираж", "округ", "норма"];
 let targetWord = '';
 let guessLetters = [];
 let attempsLeft = 10;
